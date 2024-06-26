@@ -27,7 +27,7 @@ By comparing the accuracy of the model on the training and testing datasets with
     ```
 3. Run the script:
     ```bash
-    python script.py
+    python decision_tree.py
     ```
 
 ## Example Output

@@ -1,6 +1,6 @@
 # DecisionTreeClassifier overfitting prevention demonstration
 
-This repository contains a Python script that demonstrates how setting the `max_depth` parameter of a `DecisionTreeClassifier` can improve prediction results by avoiding overfitting, using the breast cancer dataset from `sklearn.datasets`.
+This repository contains a Python script that demonstrates how playing with the `max_depth` parameter of a `DecisionTreeClassifier` can improve prediction results by avoiding overfitting, using the breast cancer dataset from `sklearn.datasets`.
 
 ## Overview
 
